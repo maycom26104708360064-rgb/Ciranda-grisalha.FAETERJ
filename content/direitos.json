@@ -1,0 +1,76 @@
+{
+  "revisao": {
+    "data_revisao": "2026-11-29",
+    "nota_linguagem": "Este guia adota a terminologia 'pessoa idosa', em alinhamento à Lei nº 14.423/2022 (alteração do Estatuto da Pessoa Idosa) e à perspectiva de pessoas idosas como sujeitos plenos de direitos."
+  },
+  "canais_protecao": [
+    {
+      "id": "disque-100",
+      "nome": "Disque 100 — Disque Direitos Humanos",
+      "telefone": "100",
+      "disponibilidade": "Gratuito, 24 horas por dia, todos os dias (inclusive fins de semana e feriados)",
+      "atendimento": "Atende denúncias de violação de direitos humanos e violência contra a pessoa idosa (física, psicológica, negligência, abandono, violência patrimonial/financeira). Aceita denúncias anônimas.",
+      "outros_canais": "WhatsApp (61) 99611-0100 · Telegram: @Direitoshumanosbrasil · Ouvidoria Nacional de Direitos Humanos",
+      "fonte": "Ministério dos Direitos Humanos e da Cidadania (MDHC)",
+      "url": "https://www.gov.br/mdh/pt-br/ondh"
+    },
+    {
+      "id": "samu-192",
+      "nome": "SAMU 192 — Urgência e Emergência Médica",
+      "telefone": "192",
+      "disponibilidade": "Gratuito, 24 horas",
+      "atendimento": "Acionar imediatamente em casos de queda grave, dor no peito, falta de ar súbita, confusão mental aguda ou perda de consciência.",
+      "outros_canais": "Corpo de Bombeiros: 193 · Polícia Militar: 190",
+      "fonte": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/samu-192"
+    },
+    {
+      "id": "creas-cras",
+      "nome": "CRAS e CREAS — Assistência Social Municipal",
+      "telefone": "Atendimento presencial na rede SUAS do município",
+      "disponibilidade": "Horário comercial da Prefeitura",
+      "atendimento": "O CRAS orienta sobre benefícios (CadÚnico, BPC) e vínculos familiares. O CREAS acompanha situações de violação de direitos, negligência e violência já ocorridas.",
+      "outros_canais": "Conselho Municipal dos Direitos da Pessoa Idosa · Ministério Público Estadual",
+      "fonte": "Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS)",
+      "url": "https://www.gov.br/mds/pt-br/acoes-e-programas/assistencia-social"
+    }
+  ],
+  "direitos": [
+    {
+      "categoria": "Benefícios e Renda",
+      "titulo": "Benefício de Prestação Continuada (BPC/LOAS)",
+      "resumo": "Garante 1 salário mínimo mensal à pessoa idosa com 65 anos ou mais que comprove não possuir meios de prover a própria manutenção nem de tê-la provida por sua família (renda familiar mensal por pessoa inferior a 1/4 do salário mínimo, conforme critérios legais da LOAS).",
+      "como_acessar": "Inscrição prévia e atualizada no Cadastro Único (CadÚnico) no CRAS do município, seguida de solicitação pelo portal/app Meu INSS ou telefone 135. Não exige contribuição prévia ao INSS.",
+      "base_legal": "Lei nº 8.742/1993 (LOAS) e Lei nº 10.741/2003 (Art. 34)",
+      "fonte": "MDS / INSS",
+      "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-assistenciais/beneficio-assistencial-a-pessoa-idosa-bpc"
+    },
+    {
+      "categoria": "Transporte e Mobilidade",
+      "titulo": "Gratuidade no Transporte Coletivo Urbano e Interestadual",
+      "resumo": "Pessoas a partir de 65 anos têm direito à gratuidade nos transportes coletivos públicos urbanos e semiurbanos (exceto serviços seletivos e especiais), bastando apresentar documento oficial com foto. Entre 60 e 64 anos, a gratuidade urbana depende de legislação local de cada município/estado.",
+      "como_acessar": "No transporte interestadual (ônibus, trem ou barco entre estados), a Lei garante 2 vagas gratuitas por veículo para pessoas com 60+ anos e renda igual ou inferior a 2 salários mínimos (ou desconto mínimo de 50% se as vagas já estiverem ocupadas), mediante emissão da Carteira da Pessoa Idosa ou comprovante de renda.",
+      "base_legal": "Estatuto da Pessoa Idosa — Lei nº 10.741/2003 (Arts. 39 e 40)",
+      "fonte": "Presidência da República / Portal Gov.br",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm"
+    },
+    {
+      "categoria": "Saúde e Cuidado no SUS",
+      "titulo": "Atenção Integral, Medicamentos e Prioridade no Atendimento",
+      "resumo": "Pessoas com 60 anos ou mais têm direito à atenção integral à saúde pelo SUS, incluindo acompanhamento na Atenção Primária (UBS/Estratégia Saúde da Família), vacinação, Caderneta de Saúde da Pessoa Idosa e acesso gratuito a medicamentos de uso contínuo nas farmácias básicas e no Programa Farmácia Popular.",
+      "como_acessar": "Procure a Unidade Básica de Saúde (UBS) de referência do seu território com documento de identidade e Cartão Nacional de Saúde (CNS). Pessoas com 80 anos ou mais têm prioridade especial entre as demais pessoas idosas (Lei nº 13.466/2017).",
+      "base_legal": "Estatuto da Pessoa Idosa (Arts. 15 a 19) e Lei nº 13.466/2017",
+      "fonte": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/saude-da-pessoa-idosa"
+    },
+    {
+      "categoria": "Documentação e Acesso",
+      "titulo": "Carteira da Pessoa Idosa",
+      "resumo": "Documento gratuito destinado a pessoas com 60 anos ou mais que possuem renda individual igual ou inferior a 2 salários mínimos e estão inscritas no CadÚnico, facilitando a comprovação do direito à gratuidade ou desconto no transporte interestadual.",
+      "como_acessar": "Emissão imediata pela internet (gov.br com conta Gov.br) ou presencialmente no CRAS do município.",
+      "base_legal": "Decreto nº 5.934/2006 e Estatuto da Pessoa Idosa",
+      "fonte": "Ministério do Desenvolvimento e Assistência Social (MDS)",
+      "url": "https://carteiraidoso.cidadania.gov.br/"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Ciranda Grisalha",
+  "description": "Painel público de envelhecimento populacional, pirâmides etárias comparativas (IBGE Censo 2022 e Projeções), pressão na Atenção Básica (CNES) e guia de direitos da pessoa idosa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
